@@ -4,9 +4,7 @@ I am a 2nd-year Computer Engineering student currently experiencing an Erasmus+ 
 
 ## 🚀 About Me
 - 🎓 Studying Computer Engineering at Osmaniye Korkut Ata University
-- 🌍 Currently an Erasmus+ Student at Gdańsk University of Technology (Spring 2026)
 - 🧠 Interested in Data Science, Artificial Intelligence, and Cybersecurity
-- 🛠️ Currently working on 3D Urban GIS Simulations and Autonomous Control tasks
 
 ## 🛠️ Tech Stack & Tools
 - **Languages:** C, C++, Python
