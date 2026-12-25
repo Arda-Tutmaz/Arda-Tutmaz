@@ -1,6 +1,6 @@
 # Hi there, I'm Arda Tutmaz 👋
 
-I am a 2nd-year Computer Engineering student currently experiencing an Erasmus+ mobility at Gdańsk University of Technology. I love turning logical problems into functional code and exploring new tech stacks.
+I am a 3rd-year Computer Engineering student currently experiencing an Erasmus+ mobility at Gdańsk University of Technology. I love turning logical problems into functional code and exploring new tech stacks.
 
 ## 🚀 About Me
 - 🎓 Studying Computer Engineering at Osmaniye Korkut Ata University
